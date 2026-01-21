@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: #000;
+}
+
+/* Top Bar */
+.top-bar {
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0077b6;
+}
+
+.logo span {
+    color: #d62828;
+}
+
+nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #0077b6;
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    background-image: url("Hero.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #0077b6;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn.light {
+    background: white;
+    color: #0077b6;
+}
+
+/* Sections */
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.welcome p {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Services */
+.services {
+    background: #f6f6f6;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 6px;
+}
+
+/* Why */
+.why {
+    background: #555;
+    color: white;
+}
+
+/* CTA */
+.cta {
+    position: relative;
+    background-image: url("Berrysoft Images/Bg img 1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.cta .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.cta-content {
+    position: relative;
+}
+
+/* Partners */
+.partner-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.partner-logos img {
+    max-width: 25%;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: #ccc;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding: 50px 8%;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+}
